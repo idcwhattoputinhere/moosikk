@@ -26,6 +26,7 @@ app.listen(process.env.PORT || 3000, () => {
     console.log("app running on http://localhost:3000");
 });
 
+module.exports = app;
 // __   _______ ____  _       ____  _____    _    ____  
 // \ \ / /_   _|  _ \| |     |  _ \| ____|  / \  |  _ \ 
 //  \ V /  | | | | | | |     | | | |  _|   / _ \ | | | |
